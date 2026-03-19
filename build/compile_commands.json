@@ -1,0 +1,104 @@
+[
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/Acceptor.cc.o -c /home/es/mymuduo/Acceptor.cc",
+  "file": "/home/es/mymuduo/Acceptor.cc",
+  "output": "CMakeFiles/mymuduo.dir/Acceptor.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/Buffer.cc.o -c /home/es/mymuduo/Buffer.cc",
+  "file": "/home/es/mymuduo/Buffer.cc",
+  "output": "CMakeFiles/mymuduo.dir/Buffer.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/Channel.cc.o -c /home/es/mymuduo/Channel.cc",
+  "file": "/home/es/mymuduo/Channel.cc",
+  "output": "CMakeFiles/mymuduo.dir/Channel.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/CurrentThread.cc.o -c /home/es/mymuduo/CurrentThread.cc",
+  "file": "/home/es/mymuduo/CurrentThread.cc",
+  "output": "CMakeFiles/mymuduo.dir/CurrentThread.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/DefaultPoller.cc.o -c /home/es/mymuduo/DefaultPoller.cc",
+  "file": "/home/es/mymuduo/DefaultPoller.cc",
+  "output": "CMakeFiles/mymuduo.dir/DefaultPoller.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/EPollPoller.cc.o -c /home/es/mymuduo/EPollPoller.cc",
+  "file": "/home/es/mymuduo/EPollPoller.cc",
+  "output": "CMakeFiles/mymuduo.dir/EPollPoller.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/EventLoop.cc.o -c /home/es/mymuduo/EventLoop.cc",
+  "file": "/home/es/mymuduo/EventLoop.cc",
+  "output": "CMakeFiles/mymuduo.dir/EventLoop.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/EventLoopThread.cc.o -c /home/es/mymuduo/EventLoopThread.cc",
+  "file": "/home/es/mymuduo/EventLoopThread.cc",
+  "output": "CMakeFiles/mymuduo.dir/EventLoopThread.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/EventLoopThreadPool.cc.o -c /home/es/mymuduo/EventLoopThreadPool.cc",
+  "file": "/home/es/mymuduo/EventLoopThreadPool.cc",
+  "output": "CMakeFiles/mymuduo.dir/EventLoopThreadPool.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/InetAddress.cpp.o -c /home/es/mymuduo/InetAddress.cpp",
+  "file": "/home/es/mymuduo/InetAddress.cpp",
+  "output": "CMakeFiles/mymuduo.dir/InetAddress.cpp.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/Logger.cpp.o -c /home/es/mymuduo/Logger.cpp",
+  "file": "/home/es/mymuduo/Logger.cpp",
+  "output": "CMakeFiles/mymuduo.dir/Logger.cpp.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/Poller.cc.o -c /home/es/mymuduo/Poller.cc",
+  "file": "/home/es/mymuduo/Poller.cc",
+  "output": "CMakeFiles/mymuduo.dir/Poller.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/Socket.cc.o -c /home/es/mymuduo/Socket.cc",
+  "file": "/home/es/mymuduo/Socket.cc",
+  "output": "CMakeFiles/mymuduo.dir/Socket.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/TcpConnection.cc.o -c /home/es/mymuduo/TcpConnection.cc",
+  "file": "/home/es/mymuduo/TcpConnection.cc",
+  "output": "CMakeFiles/mymuduo.dir/TcpConnection.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/TcpServer.cc.o -c /home/es/mymuduo/TcpServer.cc",
+  "file": "/home/es/mymuduo/TcpServer.cc",
+  "output": "CMakeFiles/mymuduo.dir/TcpServer.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/Thread.cc.o -c /home/es/mymuduo/Thread.cc",
+  "file": "/home/es/mymuduo/Thread.cc",
+  "output": "CMakeFiles/mymuduo.dir/Thread.cc.o"
+},
+{
+  "directory": "/home/es/mymuduo/build",
+  "command": "/usr/bin/c++ -Dmymuduo_EXPORTS   -g -std=c++11 -fPIC -o CMakeFiles/mymuduo.dir/Timestamp.cpp.o -c /home/es/mymuduo/Timestamp.cpp",
+  "file": "/home/es/mymuduo/Timestamp.cpp",
+  "output": "CMakeFiles/mymuduo.dir/Timestamp.cpp.o"
+}
+]
